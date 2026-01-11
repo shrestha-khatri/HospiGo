@@ -1,0 +1,408 @@
+/* MyBedBookings.css - Swiggy Checkout Perfection */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.bookbed-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 24px;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.bookbed-page::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 20% 80%, rgba(252, 128, 25, 0.05) 0%, transparent 50%),
+              radial-gradient(circle at 80% 20%, rgba(34, 197, 94, 0.05) 0%, transparent 50%);
+  z-index: -1;
+}
+
+.bookbed-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Header - Swiggy Checkout Header */
+.bookbed-header {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(24px);
+  border-radius: 24px;
+  padding: 32px 32px 24px;
+  margin-bottom: 32px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.bookbed-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #fc8019, #22c55e, #3b82f6);
+}
+
+.hospital-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(135deg, #fc8019, #f97316);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 24px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 20px rgba(252, 128, 25, 0.3);
+}
+
+.hospital-icon {
+  font-size: 20px;
+}
+
+.hospital-id {
+  letter-spacing: 0.5px;
+}
+
+.bookbed-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.bookbed-subtitle {
+  font-size: 18px;
+  color: #6b7280;
+  font-weight: 400;
+}
+
+/* Booking Card - Swiggy Order Summary */
+.booking-card {
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(28px);
+  border-radius: 28px;
+  padding: 40px 32px;
+  box-shadow: 0 16px 64px rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+.booking-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(252, 128, 25, 0.03) 0%, transparent 70%);
+  z-index: 0;
+}
+
+/* Booking Details - Swiggy Order Items */
+.booking-details {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 32px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.detail-row.highlight {
+  background: linear-gradient(90deg, rgba(34, 197, 94, 0.1) 0%, transparent 100%);
+  border-radius: 16px;
+  padding: 24px 16px;
+  margin: 12px -16px;
+  border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+.detail-label {
+  font-size: 16px;
+  color: #374151;
+  font-weight: 500;
+}
+
+.detail-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.detail-row.highlight .detail-value {
+  color: #16a34a;
+  font-size: 20px;
+}
+
+/* Confirm Button - Swiggy Checkout CTA */
+.booking-actions {
+  position: relative;
+  z-index: 1;
+}
+
+.confirm-button {
+  width: 100%;
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  color: white;
+  border: none;
+  padding: 20px;
+  border-radius: 24px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 12px 32px rgba(34, 197, 94, 0.4);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.confirm-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.6s;
+}
+
+.confirm-button:hover::before {
+  left: 100%;
+}
+
+.confirm-button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 48px rgba(34, 197, 94, 0.5);
+}
+
+.confirm-button:active:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.confirm-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+/* Button States */
+.confirm-button.loading {
+  background: linear-gradient(135deg, #6b7280, #9ca3af);
+  box-shadow: 0 12px 32px rgba(107, 114, 128, 0.3);
+}
+
+.confirm-button.success {
+  background: linear-gradient(135deg, #10b981, #059669);
+  animation: successPulse 0.6s ease-in-out;
+}
+
+@keyframes successPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.confirm-button.error {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  animation: shake 0.5s ease-in-out;
+  box-shadow: 0 12px 32px rgba(239, 68, 68, 0.4);
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+/* Spinner & Icons */
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top: 2px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.checkmark {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Error Message - Swiggy Alert */
+.error-message {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.1), rgba(239, 68, 68, 0.05));
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 16px;
+  padding: 20px;
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  animation: slideDown 0.4s ease-out;
+  font-size: 16px;
+  color: #dc2626;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.error-icon {
+  font-size: 20px;
+}
+
+/* Tablet Styles */
+@media (max-width: 768px) {
+  .bookbed-page {
+    padding: 20px 16px;
+  }
+  
+  .bookbed-header {
+    padding: 28px 24px 20px;
+    margin-bottom: 24px;
+    border-radius: 20px;
+  }
+  
+  .bookbed-title {
+    font-size: 32px;
+  }
+  
+  .booking-card {
+    padding: 32px 24px;
+    border-radius: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .detail-row {
+    padding: 16px 0;
+  }
+  
+  .detail-row.highlight {
+    margin: 8px -12px;
+    padding: 20px 12px;
+  }
+}
+
+/* Mobile Styles - Swiggy Mobile Checkout */
+@media (max-width: 480px) {
+  .bookbed-page {
+    padding: 16px 12px;
+  }
+  
+  .bookbed-header {
+    padding: 24px 20px 16px;
+  }
+  
+  .bookbed-title {
+    font-size: 28px;
+  }
+  
+  .bookbed-subtitle {
+    font-size: 16px;
+  }
+  
+  .booking-card {
+    padding: 28px 20px;
+  }
+  
+  .hospital-badge {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+  
+  .confirm-button {
+    padding: 18px;
+    font-size: 17px;
+  }
+  
+  .detail-value {
+    font-size: 17px;
+  }
+}
+
+/* Landscape Mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+  .booking-card {
+    padding: 24px 20px;
+  }
+  
+  .detail-row {
+    padding: 12px 0;
+  }
+}
+
+/* Accessibility */
+.confirm-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.4);
+}
+
+.error-message:focus-within {
+  outline: 2px solid rgba(239, 68, 68, 0.4);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.2s !important;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(252, 128, 25, 0.4);
+  border-radius: 3px;
+}

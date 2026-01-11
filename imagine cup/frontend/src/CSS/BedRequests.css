@@ -1,0 +1,457 @@
+/* BedRequests.css - Swiggy Orders Management Perfection */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  .bed-requests-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 24px;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    position: relative;
+    overflow-x: hidden;
+  }
+  
+  .bed-requests-page::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 10% 90%, rgba(252, 128, 25, 0.06) 0%, transparent 50%),
+                radial-gradient(circle at 90% 10%, rgba(34, 197, 94, 0.06) 0%, transparent 50%);
+    z-index: -1;
+  }
+  
+  .bed-requests-container {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  
+  /* Header - Swiggy Orders Header */
+  .bed-requests-header {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(28px);
+    border-radius: 28px;
+    padding: 40px 56px;
+    margin-bottom: 48px;
+    box-shadow: 0 16px 64px rgba(0, 0, 0, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .bed-requests-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 8px;
+    background: linear-gradient(90deg, #fc8019, #22c55e);
+  }
+  
+  .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  
+  .page-title {
+    font-size: 44px;
+    font-weight: 800;
+    color: #1f2937;
+    margin: 0;
+    line-height: 1.1;
+  }
+  
+  .requests-count {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 28px;
+    font-size: 18px;
+    font-weight: 700;
+    box-shadow: 0 12px 32px rgba(34, 197, 94, 0.3);
+  }
+  
+  /* Requests Grid - Swiggy Order Cards */
+  .bed-requests-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+    gap: 28px;
+    padding-bottom: 80px;
+  }
+  
+  .bed-request-card {
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(24px);
+    border-radius: 28px;
+    padding: 36px;
+    box-shadow: 0 16px 64px rgba(0, 0, 0, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    height: 240px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .bed-request-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    transition: all 0.3s ease;
+  }
+  
+  .status-pending::before {
+    background: linear-gradient(90deg, #fc8019, #f97316);
+  }
+  
+  .status-approved::before {
+    background: linear-gradient(90deg, #22c55e, #16a34a);
+  }
+  
+  .status-rejected::before {
+    background: linear-gradient(90deg, #ef4444, #dc2626);
+  }
+  
+  /* Request Header */
+  .request-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    position: relative;
+  }
+  
+  .request-user {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex: 1;
+  }
+  
+  .user-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #6b7280, #9ca3af);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    box-shadow: 0 12px 32px rgba(107, 114, 128, 0.3);
+    flex-shrink: 0;
+  }
+  
+  .user-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .user-id {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1f2937;
+  }
+  
+  .bed-status-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .status-label {
+    font-size: 15px;
+    color: #6b7280;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .status-badge {
+    padding: 8px 20px;
+    border-radius: 24px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  .status-pending {
+    background: linear-gradient(135deg, #fc8019, #f97316);
+    color: white;
+  }
+  
+  .status-approved {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+  }
+  
+  .status-rejected {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: white;
+  }
+  
+  .bed-icon-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  
+  .bed-icon {
+    font-size: 48px;
+    filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.15));
+  }
+  
+  .status-indicator {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  }
+  
+  .status-indicator.status-pending {
+    background: #fc8019;
+    animation: pulse 2s infinite;
+  }
+  
+  .status-indicator.status-approved {
+    background: #22c55e;
+    box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.3);
+  }
+  
+  .status-indicator.status-rejected {
+    background: #ef4444;
+  }
+  
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(252, 128, 25, 0.7); }
+    70% { box-shadow: 0 0 0 12px rgba(252, 128, 25, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(252, 128, 25, 0); }
+  }
+  
+  /* Action Buttons - Swiggy Approve/Reject */
+  .bed-request-actions {
+    display: flex;
+    gap: 16px;
+    margin-top: auto;
+  }
+  
+  .action-btn {
+    flex: 1;
+    padding: 16px 24px;
+    border-radius: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: none;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  }
+  
+  .primary-btn {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    box-shadow: 0 12px 32px rgba(34, 197, 94, 0.3);
+  }
+  
+  .primary-btn:hover:not(:disabled) {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 48px rgba(34, 197, 94, 0.4);
+  }
+  
+  .primary-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+  }
+  
+  .danger-btn {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: white;
+    box-shadow: 0 12px 32px rgba(239, 68, 68, 0.3);
+  }
+  
+  .danger-btn:hover:not(:disabled) {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 48px rgba(239, 68, 68, 0.4);
+  }
+  
+  .danger-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+  }
+  
+  .btn-icon {
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+  /* Empty State */
+  .empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 80px 40px;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+    border-radius: 28px;
+    border: 2px dashed rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+    box-shadow: 0 16px 64px rgba(0, 0, 0, 0.08);
+  }
+  
+  .empty-icon {
+    font-size: 96px;
+    margin-bottom: 32px;
+    display: block;
+    opacity: 0.6;
+    animation: bounce 3s infinite;
+  }
+  
+  @keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-20px); }
+    60% { transform: translateY(-10px); }
+  }
+  
+  .empty-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #6b7280;
+    margin-bottom: 16px;
+  }
+  
+  .empty-subtitle {
+    font-size: 18px;
+    color: #9ca3af;
+    line-height: 1.6;
+  }
+  
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .bed-requests-grid {
+      grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+      gap: 24px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .bed-requests-page {
+      padding: 20px 16px;
+    }
+    
+    .bed-requests-header {
+      padding: 36px 32px;
+      margin-bottom: 40px;
+      border-radius: 24px;
+    }
+    
+    .header-content {
+      flex-direction: column;
+      gap: 16px;
+      align-items: center;
+    }
+    
+    .page-title {
+      font-size: 36px;
+    }
+    
+    .bed-requests-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    
+    .bed-request-card {
+      padding: 32px 28px;
+      height: auto;
+      border-radius: 20px;
+    }
+    
+    .request-header {
+      flex-direction: column;
+      gap: 20px;
+      align-items: stretch;
+    }
+    
+    .bed-request-actions {
+      flex-direction: column;
+    }
+    
+    .action-btn {
+      padding: 18px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .page-title {
+      font-size: 28px;
+    }
+    
+    .requests-count {
+      padding: 10px 24px;
+      font-size: 16px;
+    }
+  }
+  
+  /* Accessibility */
+  .bed-request-card:focus-within {
+    outline: 3px solid rgba(252, 128, 25, 0.5);
+    outline-offset: 2px;
+  }
+  
+  .action-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(252, 128, 25, 0.4);
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.2s !important;
+    }
+  }
+  
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.02);
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: rgba(252, 128, 25, 0.4);
+    border-radius: 4px;
+  }
+  

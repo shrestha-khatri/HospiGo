@@ -1,0 +1,487 @@
+/* BookAppointment.css - Swiggy Dashboard Variant Perfection */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  .appointment-dashboard-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 24px;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    position: relative;
+    overflow-x: hidden;
+  }
+  
+  .appointment-dashboard-page::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 25% 75%, rgba(252, 128, 25, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 75% 25%, rgba(34, 197, 94, 0.05) 0%, transparent 50%);
+    z-index: -1;
+  }
+  
+  .appointment-container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Header - Swiggy Style */
+  .appointment-header {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(28px);
+    border-radius: 28px;
+    padding: 40px 48px;
+    margin-bottom: 48px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+  }
+  
+  .appointment-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, #fc8019, #22c55e, #3b82f6);
+  }
+  
+  .dashboard-title {
+    font-size: 44px;
+    font-weight: 800;
+    color: #1f2937;
+    margin: 0;
+    line-height: 1.1;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  }
+  
+  /* Beds Section - Swiggy Restaurant Cards */
+  .beds-section {
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(24px);
+    border-radius: 24px;
+    padding: 40px;
+    margin-bottom: 40px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .beds-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #22c55e, #16a34a);
+    opacity: 0.8;
+  }
+  
+  .beds-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 32px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.03);
+  }
+  
+  .beds-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+    gap: 24px;
+  }
+  
+  .bed-item {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(16px);
+    border-radius: 24px;
+    padding: 32px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    height: 120px;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .bed-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 56px rgba(0, 0, 0, 0.15);
+    border-color: rgba(255, 255, 255, 0.8);
+  }
+  
+  .bed-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .hospital-badge {
+    background: linear-gradient(135deg, #6b7280, #9ca3af);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 24px;
+    font-size: 15px;
+    font-weight: 600;
+    align-self: flex-start;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 16px rgba(107, 114, 128, 0.2);
+  }
+  
+  .bed-availability {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1f2937;
+  }
+  
+  .bed-availability strong {
+    color: #16a34a;
+    font-size: 24px;
+  }
+  
+  .book-bed-btn {
+    background: linear-gradient(135deg, #fc8019, #f97316);
+    color: white;
+    border: none;
+    padding: 16px 28px;
+    border-radius: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 12px 32px rgba(252, 128, 25, 0.3);
+    align-self: flex-start;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+  }
+  
+  .book-bed-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 48px rgba(252, 128, 25, 0.4);
+  }
+  
+  /* Specialists Section */
+  .specialists-section {
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(24px);
+    border-radius: 24px;
+    padding: 40px;
+    margin-bottom: 40px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .specialists-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    opacity: 0.8;
+  }
+  
+  .specialists-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 32px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.03);
+  }
+  
+  .specialists-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+    gap: 24px;
+  }
+  
+  .specialist-item {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(16px);
+    border-radius: 24px;
+    padding: 32px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    height: 140px;
+    overflow: hidden;
+  }
+  
+  .specialist-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 56px rgba(0, 0, 0, 0.15);
+    border-color: rgba(255, 255, 255, 0.8);
+  }
+  
+  .specialist-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .specialist-name {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1f2937;
+    margin: 0;
+    line-height: 1.2;
+  }
+  
+  .specialist-specialty {
+    font-size: 16px;
+    color: #3b82f6;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .specialist-timing {
+    font-size: 15px;
+    color: #6b7280;
+    font-weight: 500;
+  }
+  
+  .book-appointment-btn {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    border: none;
+    padding: 16px 28px;
+    border-radius: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 12px 32px rgba(34, 197, 94, 0.3);
+    align-self: flex-start;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+  }
+  
+  .book-appointment-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 48px rgba(34, 197, 94, 0.4);
+  }
+  
+  /* Quick Actions */
+  .quick-actions-section {
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(24px);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    text-align: center;
+  }
+  
+  .actions-grid {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  
+  .action-btn {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(16px);
+    border: 2px solid rgba(0, 0, 0, 0.08);
+    padding: 28px 40px;
+    border-radius: 28px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    min-height: 160px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .action-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  
+  .my-beds-btn::before {
+    background: linear-gradient(90deg, #fc8019, #f97316);
+  }
+  
+  .my-appointments-btn::before {
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+  }
+  
+  .action-btn:hover {
+    transform: translateY(-12px);
+    border-color: rgba(0, 0, 0, 0.15);
+    box-shadow: 0 28px 72px rgba(0, 0, 0, 0.18);
+  }
+  
+  .action-btn:hover::before {
+    opacity: 1;
+  }
+  
+  .secondary-btn {
+    color: #374151;
+  }
+  
+  .secondary-btn:hover {
+    background: rgba(0, 0, 0, 0.02);
+    color: #1f2937;
+  }
+  
+  /* Primary Button Class */
+  .primary-btn {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .primary-btn::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.6s;
+  }
+  
+  .primary-btn:hover::after {
+    left: 100%;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 1024px) {
+    .beds-list, .specialists-list {
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .appointment-dashboard-page {
+      padding: 20px 16px;
+    }
+    
+    .appointment-header {
+      padding: 36px 28px;
+      margin-bottom: 36px;
+      border-radius: 24px;
+    }
+    
+    .dashboard-title {
+      font-size: 36px;
+    }
+    
+    .beds-list, .specialists-list {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    
+    .beds-section, .specialists-section {
+      padding: 32px 24px;
+      border-radius: 20px;
+      margin-bottom: 32px;
+    }
+    
+    .actions-grid {
+      flex-direction: column;
+      gap: 20px;
+    }
+    
+    .action-btn {
+      min-height: 140px;
+      padding: 24px 32px;
+    }
+    
+    .bed-item, .specialist-item {
+      flex-direction: column;
+      height: auto;
+      padding: 28px 24px;
+      gap: 20px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .dashboard-title {
+      font-size: 28px;
+    }
+    
+    .beds-title, .specialists-title {
+      font-size: 24px;
+    }
+  }
+  
+  /* Accessibility & Performance */
+  section:focus-within {
+    outline: 2px solid rgba(252, 128, 25, 0.4);
+    outline-offset: 2px;
+  }
+  
+  .primary-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(252, 128, 25, 0.4);
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.2s !important;
+    }
+  }
+  
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.02);
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: rgba(252, 128, 25, 0.4);
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(252, 128, 25, 0.6);
+  }
+  
